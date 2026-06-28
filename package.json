@@ -1,0 +1,62 @@
+{
+  "name": "hwpx2html",
+  "version": "0.1.2",
+  "description": "Convert HWPX (Hancom Office / OWPML) documents to clean, Pandoc-friendly HTML, plain text, or metadata — pure JavaScript, no native dependencies",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "hwpxjs": "dist/cli.js",
+    "hwpx": "dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "HWPX",
+    "OWPML",
+    "Hancom",
+    "HTML",
+    "converter",
+    "parser",
+    "document",
+    "pandoc"
+  ],
+  "author": "Shreyanshu Bhushan <shreyanshubhushan@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shreyanshubhushan/hwpx2html.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shreyanshubhushan/hwpx2html/issues"
+  },
+  "homepage": "https://github.com/shreyanshubhushan/hwpx2html#readme",
+  "dependencies": {
+    "fast-xml-parser": "^5.2.5",
+    "jszip": "^3.10.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.9.2"
+  }
+}
